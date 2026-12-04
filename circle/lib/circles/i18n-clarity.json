@@ -1,0 +1,68 @@
+{
+ "_note": "Clarity above the join buttons and one reassurance line below them (24 Nov 2026). Hand-written, gateway-checked, not yet native-reviewed.",
+ "No meetings. Your own language. Your own time. Equal voice.": {
+  "fr": "Aucune réunion. Votre propre langue. À votre rythme. Une voix égale.",
+  "es": "Sin reuniones. En tu propio idioma. A tu propio ritmo. Voz igual.",
+  "ar": "لا اجتماعات. بلغتك. في وقتك. صوت متساوٍ.",
+  "zh": "无需开会。用你自己的语言。按你自己的时间。人人平等发声。",
+  "ru": "Никаких встреч. На вашем языке. В удобное для вас время. Равный голос.",
+  "pt": "Sem reuniões. Na sua própria língua. No seu próprio tempo. Voz igual.",
+  "hi": "कोई बैठक नहीं। आपकी अपनी भाषा। आपका अपना समय। बराबर की आवाज़।",
+  "id": "Tanpa rapat. Bahasa Anda sendiri. Waktu Anda sendiri. Suara setara.",
+  "ja": "会議はありません。ご自分の言語で。ご自分の時間で。発言権は平等です。",
+  "de": "Keine Treffen. Ihre eigene Sprache. Ihre eigene Zeit. Gleiche Stimme.",
+  "sw": "Hakuna mikutano. Lugha yako mwenyewe. Wakati wako mwenyewe. Sauti sawa."
+ },
+ "Take part in whichever weeks suit you — no fixed hours, and you can skip a week or withdraw at any time.": {
+  "fr": "Participez les semaines qui vous conviennent — sans horaires fixes, et vous pouvez sauter une semaine ou vous retirer à tout moment.",
+  "es": "Participa en las semanas que te vengan bien — sin horarios fijos, y puedes saltarte una semana o retirarte en cualquier momento.",
+  "ar": "شارك في الأسابيع التي تناسبك — بلا ساعات محددة، ويمكنك تخطي أسبوع أو الانسحاب في أي وقت.",
+  "zh": "选择适合你的任何几周参与——没有固定时间，你可以随时跳过某一周或退出。",
+  "ru": "Участвуйте в те недели, которые вам подходят, — без фиксированных часов; можно пропустить неделю или выйти в любой момент.",
+  "pt": "Participe nas semanas que lhe convierem — sem horários fixos, e pode saltar uma semana ou desistir a qualquer momento.",
+  "hi": "जिन हफ़्तों में आपको सुविधा हो, उनमें भाग लें — कोई तय घंटे नहीं, और आप कभी भी कोई हफ़्ता छोड़ सकते हैं या हट सकते हैं।",
+  "id": "Ikut serta pada minggu mana pun yang cocok bagi Anda — tanpa jam tetap, dan Anda dapat melewatkan satu minggu atau mengundurkan diri kapan saja.",
+  "ja": "ご都合のよい週だけ参加できます。決まった時間はなく、いつでも週を休んだり、参加をやめたりできます。",
+  "de": "Machen Sie in den Wochen mit, die Ihnen passen – ohne feste Zeiten; Sie können jederzeit eine Woche auslassen oder sich zurückziehen.",
+  "sw": "Shiriki katika wiki zozote zinazokufaa — hakuna saa maalum, na unaweza kuruka wiki moja au kujiondoa wakati wowote."
+ },
+ "Pressing yes saves your place and emails you a link to manage it. Nothing is published, and you can step back or delete your details at any time.": {
+  "fr": "En appuyant sur oui, votre place est réservée et vous recevez par e-mail un lien pour la gérer. Rien n’est publié, et vous pouvez vous mettre en retrait ou supprimer vos informations à tout moment.",
+  "es": "Al pulsar sí, se guarda tu plaza y recibes por correo un enlace para gestionarla. No se publica nada, y puedes retirarte o borrar tus datos en cualquier momento.",
+  "ar": "بالضغط على «نعم» يُحفظ مكانك وتصلك رسالة بالبريد الإلكتروني فيها رابط لإدارته. لا يُنشر أي شيء، ويمكنك التوقف مؤقتاً أو حذف بياناتك في أي وقت.",
+  "zh": "点击“是”即可保留你的位置，我们会通过电子邮件发给你一个管理链接。不会公开任何内容，你可以随时暂停参与或删除你的资料。",
+  "ru": "Нажав «да», вы сохраняете своё место и получаете письмо со ссылкой для управления им. Ничего не публикуется, и вы можете в любой момент приостановить участие или удалить свои данные.",
+  "pt": "Ao carregar em sim, o seu lugar fica guardado e recebe por e-mail um link para o gerir. Nada é publicado, e pode afastar-se ou apagar os seus dados a qualquer momento.",
+  "hi": "‘हाँ’ दबाने पर आपकी जगह सुरक्षित हो जाती है और उसे संभालने का लिंक आपको ईमेल से मिलता है। कुछ भी प्रकाशित नहीं होता, और आप कभी भी कुछ समय के लिए हट सकते हैं या अपना विवरण मिटा सकते हैं।",
+  "id": "Dengan menekan ya, tempat Anda tersimpan dan Anda menerima email berisi tautan untuk mengelolanya. Tidak ada yang dipublikasikan, dan Anda dapat rehat atau menghapus data Anda kapan saja.",
+  "ja": "「はい」を押すと参加枠が確保され、管理用のリンクがメールで届きます。何も公開されることはなく、いつでも参加を休んだり、登録情報を削除したりできます。",
+  "de": "Wenn Sie auf Ja drücken, ist Ihr Platz gesichert und Sie erhalten per E-Mail einen Link, um ihn zu verwalten. Nichts wird veröffentlicht, und Sie können jederzeit pausieren oder Ihre Angaben löschen.",
+  "sw": "Ukibonyeza ndiyo, nafasi yako inahifadhiwa na unatumiwa barua pepe yenye kiungo cha kuisimamia. Hakuna kinachochapishwa, na unaweza kupumzika au kufuta taarifa zako wakati wowote."
+ },
+ "Pressing yes emails you a link to confirm your place. Nothing is published, and you can step back or delete your details at any time.": {
+  "fr": "En appuyant sur oui, vous recevez par e-mail un lien pour confirmer votre place. Rien n’est publié, et vous pouvez vous mettre en retrait ou supprimer vos informations à tout moment.",
+  "es": "Al pulsar sí, recibes por correo un enlace para confirmar tu plaza. No se publica nada, y puedes retirarte o borrar tus datos en cualquier momento.",
+  "ar": "بالضغط على «نعم» تصلك رسالة بالبريد الإلكتروني فيها رابط لتأكيد مكانك. لا يُنشر أي شيء، ويمكنك التوقف مؤقتاً أو حذف بياناتك في أي وقت.",
+  "zh": "点击“是”后，我们会通过电子邮件发给你一个确认位置的链接。不会公开任何内容，你可以随时暂停参与或删除你的资料。",
+  "ru": "Нажав «да», вы получите письмо со ссылкой для подтверждения своего места. Ничего не публикуется, и вы можете в любой момент приостановить участие или удалить свои данные.",
+  "pt": "Ao carregar em sim, recebe por e-mail um link para confirmar o seu lugar. Nada é publicado, e pode afastar-se ou apagar os seus dados a qualquer momento.",
+  "hi": "‘हाँ’ दबाने पर अपनी जगह की पुष्टि करने का लिंक आपको ईमेल से मिलता है। कुछ भी प्रकाशित नहीं होता, और आप कभी भी कुछ समय के लिए हट सकते हैं या अपना विवरण मिटा सकते हैं।",
+  "id": "Dengan menekan ya, Anda menerima email berisi tautan untuk mengonfirmasi tempat Anda. Tidak ada yang dipublikasikan, dan Anda dapat rehat atau menghapus data Anda kapan saja.",
+  "ja": "「はい」を押すと、参加枠を確定するためのリンクがメールで届きます。何も公開されることはなく、いつでも参加を休んだり、登録情報を削除したりできます。",
+  "de": "Wenn Sie auf Ja drücken, erhalten Sie per E-Mail einen Link, um Ihren Platz zu bestätigen. Nichts wird veröffentlicht, und Sie können jederzeit pausieren oder Ihre Angaben löschen.",
+  "sw": "Ukibonyeza ndiyo, unatumiwa barua pepe yenye kiungo cha kuthibitisha nafasi yako. Hakuna kinachochapishwa, na unaweza kupumzika au kufuta taarifa zako wakati wowote."
+ },
+ "We’ll email you a link to confirm. Your name and email are never published, and you can step back or delete your details at any time.": {
+  "fr": "Nous vous enverrons par e-mail un lien de confirmation. Votre nom et votre adresse e-mail ne sont jamais publiés, et vous pouvez vous mettre en retrait ou supprimer vos informations à tout moment.",
+  "es": "Te enviaremos por correo un enlace para confirmar. Tu nombre y tu correo nunca se publican, y puedes retirarte o borrar tus datos en cualquier momento.",
+  "ar": "سنرسل إليك رابط تأكيد بالبريد الإلكتروني. لا يُنشر اسمك ولا بريدك الإلكتروني أبداً، ويمكنك التوقف مؤقتاً أو حذف بياناتك في أي وقت.",
+  "zh": "我们会通过电子邮件发给你一个确认链接。你的姓名和电子邮件绝不会公开，你可以随时暂停参与或删除你的资料。",
+  "ru": "Мы пришлём вам письмо со ссылкой для подтверждения. Ваше имя и адрес электронной почты никогда не публикуются, и вы можете в любой момент приостановить участие или удалить свои данные.",
+  "pt": "Vamos enviar-lhe por e-mail um link para confirmar. O seu nome e o seu e-mail nunca são publicados, e pode afastar-se ou apagar os seus dados a qualquer momento.",
+  "hi": "हम आपको पुष्टि का लिंक ईमेल करेंगे। आपका नाम और ईमेल कभी प्रकाशित नहीं होते, और आप कभी भी कुछ समय के लिए हट सकते हैं या अपना विवरण मिटा सकते हैं।",
+  "id": "Kami akan mengirimkan tautan konfirmasi lewat email. Nama dan email Anda tidak pernah dipublikasikan, dan Anda dapat rehat atau menghapus data Anda kapan saja.",
+  "ja": "確認用のリンクをメールでお送りします。お名前とメールアドレスが公開されることはなく、いつでも参加を休んだり、登録情報を削除したりできます。",
+  "de": "Wir senden Ihnen per E-Mail einen Link zur Bestätigung. Ihr Name und Ihre E-Mail-Adresse werden nie veröffentlicht, und Sie können jederzeit pausieren oder Ihre Angaben löschen.",
+  "sw": "Tutakutumia kiungo cha kuthibitisha kwa barua pepe. Jina lako na barua pepe yako havichapishwi kamwe, na unaweza kupumzika au kufuta taarifa zako wakati wowote."
+ }
+}
