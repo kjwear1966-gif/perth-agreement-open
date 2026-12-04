@@ -1,0 +1,42 @@
+{
+ "_note": "Minimal join page (3 Dec 2026, Kevin t1595u/t1596u): three short strings for the first screen. Hand-written, not yet native-reviewed.",
+ "Anonymous to your group. Free. In your own time.": {
+  "fr": "Anonyme pour votre groupe. Gratuit. À votre rythme.",
+  "es": "Anónimo para tu grupo. Gratis. A tu ritmo.",
+  "ar": "هويتك مخفية عن مجموعتك. مجاني. على وتيرتك.",
+  "zh": "对小组成员匿名。免费。按您自己的节奏。",
+  "ru": "Анонимно для вашей группы. Бесплатно. В своём темпе.",
+  "pt": "Anónimo para o seu grupo. Gratuito. No seu tempo.",
+  "hi": "आपके समूह से आपकी पहचान गुप्त। निःशुल्क। अपनी गति से।",
+  "id": "Anonim bagi kelompok Anda. Gratis. Sesuai waktu Anda sendiri.",
+  "ja": "グループ内では匿名。無料。ご自身のペースで。",
+  "de": "Anonym für Ihre Gruppe. Kostenlos. In Ihrem eigenen Tempo.",
+  "sw": "Utambulisho wako hufichwa kutoka kwa kundi lako. Bure. Kwa wakati wako mwenyewe."
+ },
+ "Try a Thought Bubble with four AIs.": {
+  "fr": "Essayez une bulle de pensée avec quatre IA.",
+  "es": "Prueba una burbuja de pensamiento con cuatro IA.",
+  "ar": "جرّب فقاعة فكر مع أربعة من الذكاء الاصطناعي.",
+  "zh": "与四个人工智能一起尝试一个思想气泡。",
+  "ru": "Попробуйте пузырь мысли с четырьмя ИИ.",
+  "pt": "Experimente uma bolha de pensamento com quatro IA.",
+  "hi": "चार एआई के साथ एक विचार बुलबुला आज़माएँ।",
+  "id": "Coba gelembung pemikiran bersama empat AI.",
+  "ja": "四つのAIと、思考のバブルを試してみましょう。",
+  "de": "Probieren Sie eine Gedankenblase mit vier KIs aus.",
+  "sw": "Jaribu kiputo cha fikra pamoja na akili bandia nne."
+ },
+ "Back": {
+  "fr": "Retour",
+  "es": "Volver",
+  "ar": "رجوع",
+  "zh": "返回",
+  "ru": "Назад",
+  "pt": "Voltar",
+  "hi": "वापस",
+  "id": "Kembali",
+  "ja": "戻る",
+  "de": "Zurück",
+  "sw": "Rudi"
+ }
+}
