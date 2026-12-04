@@ -24,7 +24,7 @@ We are not publishing it to show that it is clever. We are publishing it so that
 | Folder | What it holds |
 |---|---|
 | `circle/` | The Thought Bubbles application: how people are placed in rooms of five, how votes and rankings are recorded, the ranking maths (`circle/lib/circles/rise.js`, `practice-trueskill.js`, `practice-method-b.js`, `draw.js`), screening of ideas, and the tests. Plain Node.js; the database is Postgres (Neon in production, an in-memory PGlite copy for local runs). |
-| `simulations/` | An offline 33-week simulation that drives the real ranking code with simulated people and ideas, the rules we wrote down before running it (`PREREGISTERED-RULES.md`), and the saved results (`simulations/results/`). |
+| `simulations/` | An offline 33-week simulation that drives the real ranking code with simulated people and ideas, the rules we wrote down before running it (`PREREGISTERED-RULES.md`). Saved result files are not included; see "Saved results are not included" below to regenerate them. |
 | `LICENSE` | The full AGPL-3.0 licence text. |
 
 ## What is deliberately NOT in this release
@@ -107,17 +107,27 @@ Tests use an in-memory database (PGlite), send no email and make no network call
 
 ```bash
 cd simulations
-mkdir -p results_lite
+mkdir -p results results_lite
 node run_seed.mjs 42 main lite     # a quick 33-week run, scenario "main", seed 42 (about a minute); writes results_lite/main-42.json
-node run_seed.mjs 42 main          # the full run (3 to 5 minutes); rewrites results/main-42.json with identical numbers
-node summarise.mjs                 # recomputes summary.json from the runs in results/
+node run_seed.mjs 42 main          # the full run (3 to 5 minutes); writes results/main-42.json
+node summarise.mjs                 # computes summary.json from the runs in results/
 ```
 
-- Scenarios: `main`, `fat`, `small`, `big` (see `SCENARIOS` in `core.mjs`). Seeds used: see `summary.json` and `jobs.txt`.
+**Saved results are not included**
+
+The saved result files (`simulations/results/` and `simulations/summary.json`) are not in this repository. Anyone can regenerate them exactly: the runs are seeded, so the same seed gives identical numbers every time. The current results use scenario `main` with seeds 42, 555, 1234, 1787, 1792, 2026, 2718, 314, 7 and 99:
+
+```bash
+cd simulations
+mkdir -p results
+for s in 42 555 1234 1787 1792 2026 2718 314 7 99; do node run_seed.mjs $s main; done
+node summarise.mjs
+```
+
+- Scenarios: `main`, `fat`, `small`, `big` (see `SCENARIOS` in `core.mjs`).
 - `core.mjs` imports the real ranking code from `circle/lib/circles/`; only the world (people, ideas, judgments) is simulated.
 - `PREREGISTERED-RULES.md` is what we agreed to measure, and when we would switch methods, before any experiment was run.
-- `simulations/results/` holds 10 full runs (scenario `main`, seeds 7, 42, 99, 314, 555, 1234, 1787, 1792, 2026, 2718) made with **this** code on 5 December 2026, and `summary.json` is computed from them. Each run takes 3 to 5 minutes. Reruns give the same numbers.
-- `simulations/results-earlier-code/` holds the larger earlier set (scenarios `main`, `fat`, `small`, `big`) that the figures on the website's "How the maths works" page came from. It was made with the code **before** the new room rules (rooms of exactly five, nobody votes on their own idea) went live. It does not reproduce under the code in this folder, so treat it as history, not as a description of the current code.
+- `simulations/results-earlier-code/` holds only part of an earlier set of runs, kept as history. Those runs were made with the code **before** the new room rules (rooms of exactly five, nobody votes on their own idea) went live, and the figures on the website's "How the maths works" page came from them. They do not reproduce under the code in this folder, so do not treat them as a description of the current code.
 
 ## Reporting a flaw or a better way
 
