@@ -1,0 +1,150 @@
+{
+  "_note": "AI-review improvements 4 Dec 2026. Agent-written. Merged last in i18n.js.",
+  "33 weeks of Thought Bubbles, from 1 January to 19 August 2027, then one week to prepare the handover on 27 August 2027.": {
+    "fr": "33 semaines de bulles de pensée, du 1er janvier au 19 août 2027, puis une semaine pour préparer la passation le 27 août 2027.",
+    "es": "33 semanas de burbujas de pensamiento, del 1 de enero al 19 de agosto de 2027, y luego una semana para preparar la entrega el 27 de agosto de 2027.",
+    "ar": "33 أسبوعاً من فقاعات الفكر، من 1 يناير إلى 19 أغسطس 2027، ثم أسبوع لإعداد تسليم العهدة في 27 أغسطس 2027.",
+    "zh": "思想气泡共 33 周，从 2027 年 1 月 1 日到 8 月 19 日，随后用一周时间准备 8 月 27 日的交接。",
+    "ru": "33 недели пузырей мысли, с 1 января по 19 августа 2027 года, затем одна неделя на подготовку передачи 27 августа 2027 года.",
+    "pt": "33 semanas de bolhas de pensamento, de 1 de janeiro a 19 de agosto de 2027, e depois uma semana para preparar a passagem de testemunho a 27 de agosto de 2027.",
+    "hi": "विचार बुलबुलों के 33 सप्ताह, 1 जनवरी से 19 अगस्त 2027 तक, फिर 27 अगस्त 2027 के हस्तांतरण की तैयारी के लिए एक सप्ताह।",
+    "id": "33 minggu Gelembung Pemikiran, dari 1 Januari hingga 19 Agustus 2027, lalu satu minggu untuk menyiapkan serah terima pada 27 Agustus 2027.",
+    "ja": "思考のバブルは33週間、2027年1月1日から8月19日まで。その後の1週間で、8月27日の引き継ぎに備えます。",
+    "de": "33 Wochen der Gedankenblasen, vom 1. Januar bis zum 19. August 2027, und dann eine Woche, um die Übergabe am 27. August 2027 vorzubereiten.",
+    "sw": "Majuma 33 ya Viputo vya Fikra, kuanzia 1 Januari hadi 19 Agosti 2027, kisha juma moja la kuandaa uikabidhi tarehe 27 Agosti 2027."
+  },
+  "Before you vote, you might ask these questions. They are optional. There is no extra homework.": {
+    "fr": "Avant de voter, vous pouvez vous poser ces questions. Elles sont facultatives. Il n’y a pas de travail supplémentaire.",
+    "es": "Antes de votar, puede hacerse estas preguntas. Son opcionales. No hay tarea extra.",
+    "ar": "قبل أن تصوّت، يمكنك أن تطرح هذه الأسئلة. وهي اختيارية. لا عمل إضافياً.",
+    "zh": "投票之前，你可以先问这些问题。它们是可选的。没有额外作业。",
+    "ru": "Прежде чем голосовать, вы можете задать себе эти вопросы. Они необязательны. Дополнительной работы нет.",
+    "pt": "Antes de votar, pode fazer-se estas perguntas. São facultativas. Não há trabalho extra.",
+    "hi": "मत देने से पहले, आप ये प्रश्न पूछ सकते हैं। ये वैकल्पिक हैं। कोई अतिरिक्त कार्य नहीं है।",
+    "id": "Sebelum memberi suara, Anda boleh menanyakan hal ini. Sifatnya pilihan. Tidak ada tugas tambahan.",
+    "ja": "投票の前に、次の問いを考えてみてください。任意です。余分な宿題はありません。",
+    "de": "Bevor Sie abstimmen, können Sie sich diese Fragen stellen. Sie sind freiwillig. Es gibt keine zusätzliche Aufgabe.",
+    "sw": "Kabla ya kupiga kura, waweza kujiuliza maswali haya. Ni ya hiari. Hakuna kazi ya ziada."
+  },
+  "What is the strongest argument against this idea?": {
+    "fr": "Quel est l’argument le plus fort contre cette idée ?",
+    "es": "¿Cuál es el argumento más fuerte contra esta idea?",
+    "ar": "ما أقوى حجة ضد هذه الفكرة؟",
+    "zh": "反对这个想法的最有力理由是什么？",
+    "ru": "Какой самый сильный довод против этой идеи?",
+    "pt": "Qual é o argumento mais forte contra esta ideia?",
+    "hi": "इस विचार के विरुद्ध सबसे प्रबल तर्क क्या है?",
+    "id": "Apa argumen terkuat menentang gagasan ini?",
+    "ja": "このアイデアに対する、いちばん強い反論は何か。",
+    "de": "Was ist das stärkste Argument gegen diese Idee?",
+    "sw": "Ni hoja ipi yenye nguvu zaidi dhidi ya wazo hili?"
+  },
+  "What might we have overlooked?": {
+    "fr": "Qu’aurions-nous pu négliger ?",
+    "es": "¿Qué podríamos haber pasado por alto?",
+    "ar": "ما الذي ربما أغفلناه؟",
+    "zh": "我们可能忽略了什么？",
+    "ru": "Что мы могли упустить?",
+    "pt": "O que poderíamos ter deixado passar?",
+    "hi": "हमने क्या नज़रअंदाज़ किया होगा?",
+    "id": "Apa yang mungkin kita lewatkan?",
+    "ja": "見落としていることはないか。",
+    "de": "Was könnten wir übersehen haben?",
+    "sw": "Je, kuna kitu tulichoweza kukosa?"
+  },
+  "Is there a better way?": {
+    "fr": "Y a-t-il une meilleure façon ?",
+    "es": "¿Hay una forma mejor?",
+    "ar": "هل هناك طريق أفضل؟",
+    "zh": "有没有更好的办法？",
+    "ru": "Есть ли лучший способ?",
+    "pt": "Há uma maneira melhor?",
+    "hi": "क्या कोई बेहतर तरीका है?",
+    "id": "Adakah cara yang lebih baik?",
+    "ja": "よりよい方法はあるか。",
+    "de": "Gibt es einen besseren Weg?",
+    "sw": "Je, kuna njia bora?"
+  },
+  "A recorded objection": {
+    "fr": "Une objection enregistrée",
+    "es": "Una objeción registrada",
+    "ar": "اعتراض مسجّل",
+    "zh": "一条记录在案的异议",
+    "ru": "Записанное возражение",
+    "pt": "Uma objeção registada",
+    "hi": "एक दर्ज आपत्ति",
+    "id": "Sebuah keberatan yang tercatat",
+    "ja": "記録された異論",
+    "de": "Ein festgehaltener Einwand",
+    "sw": "Pingamizi lililorekodiwa"
+  },
+  "Seeded by the custodian from public reviews. To be judged like any other idea.": {
+    "fr": "Proposé par le gardien à partir d’examens publics. À juger comme toute autre idée.",
+    "es": "Propuesto por el custodio a partir de reseñas públicas. A juzgar como cualquier otra idea.",
+    "ar": "زرعها الأمين من مراجعات علنية. تُحكم كأي فكرة أخرى.",
+    "zh": "由监护人根据公开评论播下。将与其他想法一样接受评判。",
+    "ru": "Посеяно хранителем по итогам открытых отзывов. Оценивается как любая другая идея.",
+    "pt": "Semeado pelo depositário a partir de análises públicas. A julgar como qualquer outra ideia.",
+    "hi": "सार्वजनिक समीक्षाओं से संरक्षक द्वारा बोया गया। किसी अन्य विचार की तरह ही जाँचा जाएगा।",
+    "id": "Ditabur oleh penjaga dari tinjauan publik. Dinilai seperti gagasan lain.",
+    "ja": "公開の検討から、保管者が種として置いたものです。ほかのアイデアと同じように判断されます。",
+    "de": "Vom Hüter aus öffentlichen Prüfungen gesetzt. Zu beurteilen wie jede andere Idee.",
+    "sw": "Imepandwa na mlezi kutokana na mapitio ya umma. Itahukumiwa kama wazo lolote lingine."
+  },
+  "Practice questions": {
+    "en": "Practice questions"
+  },
+  "Practice question": {
+    "en": "Practice question"
+  },
+  "When an AI takes part, that input is marked as AI-assisted. AI input is never presented as a human vote.": {
+    "en": "When an AI takes part, that input is marked as AI-assisted. AI input is never presented as a human vote."
+  },
+  "See the practice questions": {
+    "en": "See the practice questions"
+  },
+  "How can we best make sure each voice belongs to one real person, while protecting privacy?": {
+    "en": "How can we best make sure each voice belongs to one real person, while protecting privacy?"
+  },
+  "Should each idea show two counts, one from verified people and one from everyone, with the verified count deciding?": {
+    "en": "Should each idea show two counts, one from verified people and one from everyone, with the verified count deciding?"
+  },
+  "How should our starting guidelines be improved?": {
+    "en": "How should our starting guidelines be improved?"
+  },
+  "How can we reach people who know hunger first-hand and make sure their voices are heard?": {
+    "en": "How can we reach people who know hunger first-hand and make sure their voices are heard?"
+  },
+  "How should the youthful council be chosen and protected from capture?": {
+    "en": "How should the youthful council be chosen and protected from capture?"
+  },
+  "Should universities be invited to study whether this method works?": {
+    "en": "Should universities be invited to study whether this method works?"
+  },
+  "What is the strongest argument against The Perth Agreement, and how should we answer it?": {
+    "en": "What is the strongest argument against The Perth Agreement, and how should we answer it?"
+  },
+  "What is the best part of this idea, and how can we make sure it works?": {
+    "en": "What is the best part of this idea, and how can we make sure it works?"
+  },
+  "How can The Perth Agreement become self-sustaining and keep improving, independent of any individual, institution, government or financial interest?": {
+    "en": "How can The Perth Agreement become self-sustaining and keep improving, independent of any individual, institution, government or financial interest?"
+  },
+  "Practice round: these are real questions, but results here are not decisions. On 1 January the same questions go to the full crowd.": {
+    "en": "Practice round: these are real questions, but results here are not decisions. On 1 January the same questions go to the full crowd."
+  },
+  "Ideas in any language are welcome. Until automatic translation is switched on, include an English version if you can.": {
+    "en": "Ideas in any language are welcome. Until automatic translation is switched on, include an English version if you can.",
+    "fr": "Les idées dans toutes les langues sont les bienvenues. Tant que la traduction automatique n’est pas activée, ajoutez une version anglaise si vous le pouvez.",
+    "es": "Las ideas en cualquier idioma son bienvenidas. Hasta que se active la traducción automática, incluye una versión en inglés si puedes.",
+    "ar": "الأفكار مرحب بها بأي لغة. إلى أن تُفعَّل الترجمة الآلية، أضف نسخة إنجليزية إن استطعت.",
+    "zh": "欢迎用任何语言提出想法。在自动翻译开启之前，如可以，请同时附上英文版本。",
+    "ru": "Идеи на любом языке приветствуются. Пока автоматический перевод не включён, добавьте английскую версию, если можете.",
+    "pt": "Ideias em qualquer idioma são bem-vindas. Até a tradução automática ser ligada, inclua uma versão em inglês se puder.",
+    "hi": "किसी भी भाषा में विचार स्वागत योग्य हैं। जब तक स्वचालित अनुवाद चालू नहीं होता, यदि हो सके तो एक अंग्रेज़ी संस्करण भी दें।",
+    "id": "Ide dalam bahasa apa pun disambut. Sampai terjemahan otomatis diaktifkan, sertakan versi bahasa Inggris jika Anda bisa.",
+    "ja": "どの言語のアイデアも歓迎します。自動翻訳が始まるまでは、できる場合は英語版も添えてください。",
+    "de": "Ideen in jeder Sprache sind willkommen. Solange die automatische Übersetzung nicht eingeschaltet ist, fügen Sie bitte eine englische Fassung hinzu, wenn Sie können.",
+    "sw": "Mawazo katika lugha yoyote yanakaribishwa. Mpaka tafsiri otomatiki iwashe, ongeza toleo la Kiingereza ukiweza."
+  }
+}
