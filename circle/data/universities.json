@@ -1,0 +1,227 @@
+[
+ {
+  "slug": "curtin",
+  "name": "Curtin University",
+  "body": "Curtin Student Guild",
+  "country": "Australia",
+  "lat": -32.005,
+  "lon": 115.894,
+  "word": "CURTIN"
+ },
+ {
+  "slug": "uwa",
+  "name": "University of Western Australia",
+  "body": "UWA Student Guild",
+  "country": "Australia",
+  "lat": -31.98,
+  "lon": 115.818,
+  "word": "UWA"
+ },
+ {
+  "slug": "harvard",
+  "name": "Harvard University",
+  "body": "Harvard Undergraduate Association",
+  "country": "United States",
+  "lat": 42.374,
+  "lon": -71.117,
+  "word": "HARVARD"
+ },
+ {
+  "slug": "tokyo",
+  "name": "University of Tokyo",
+  "body": "Komaba Student Union",
+  "country": "Japan",
+  "lat": 35.66,
+  "lon": 139.684,
+  "word": "KOMABA"
+ },
+ {
+  "slug": "ui",
+  "name": "Universitas Indonesia",
+  "body": "BEM UI",
+  "country": "Indonesia",
+  "lat": -6.362,
+  "lon": 106.827,
+  "word": "DEPOK"
+ },
+ {
+  "slug": "delhi",
+  "name": "University of Delhi",
+  "body": "Delhi University Students' Union",
+  "country": "India",
+  "lat": 28.689,
+  "lon": 77.21,
+  "word": "DELHI"
+ },
+ {
+  "slug": "jnu",
+  "name": "Jawaharlal Nehru University",
+  "body": "JNU Students' Union",
+  "country": "India",
+  "lat": 28.54,
+  "lon": 77.166,
+  "word": "JNU"
+ },
+ {
+  "slug": "tsinghua",
+  "name": "Tsinghua University",
+  "body": "Tsinghua Student Associations",
+  "country": "China",
+  "lat": 40.0,
+  "lon": 116.326,
+  "word": "TSINGHUA"
+ },
+ {
+  "slug": "pku",
+  "name": "Peking University",
+  "body": "PKU Student Union",
+  "country": "China",
+  "lat": 39.987,
+  "lon": 116.306,
+  "word": "PEKING"
+ },
+ {
+  "slug": "msu",
+  "name": "Lomonosov Moscow State University",
+  "body": "MSU Student Council",
+  "country": "Russia",
+  "lat": 55.703,
+  "lon": 37.53,
+  "word": "LOMONOSOV"
+ },
+ {
+  "slug": "zayed",
+  "name": "Zayed University",
+  "body": "ZU Student Council",
+  "country": "United Arab Emirates",
+  "lat": 25.1,
+  "lon": 55.38,
+  "word": "ZAYED"
+ },
+ {
+  "slug": "khalifa",
+  "name": "Khalifa University",
+  "body": "KU Student Council",
+  "country": "United Arab Emirates",
+  "lat": 24.447,
+  "lon": 54.395,
+  "word": "KHALIFA"
+ },
+ {
+  "slug": "uct",
+  "name": "University of Cape Town",
+  "body": "UCT Students' Representative Council",
+  "country": "South Africa",
+  "lat": -33.957,
+  "lon": 18.461,
+  "word": "CAPETOWN"
+ },
+ {
+  "slug": "uchile",
+  "name": "Universidad de Chile",
+  "body": "Federación de Estudiantes de la Universidad de Chile (FECh)",
+  "country": "Chile",
+  "lat": -33.444,
+  "lon": -70.651,
+  "word": "UCHILE"
+ },
+ {
+  "slug": "oxford",
+  "name": "University of Oxford",
+  "body": "Oxford SU",
+  "country": "United Kingdom",
+  "lat": 51.754,
+  "lon": -1.254,
+  "word": "OXFORD"
+ },
+ {
+  "slug": "mit",
+  "name": "Massachusetts Institute of Technology",
+  "body": "MIT Undergraduate Association",
+  "country": "United States",
+  "lat": 42.36,
+  "lon": -71.094,
+  "word": "MIT"
+ },
+ {
+  "slug": "imperial",
+  "name": "Imperial College London",
+  "body": "Imperial College Union",
+  "country": "United Kingdom",
+  "lat": 51.499,
+  "lon": -0.175,
+  "word": "IMPERIAL"
+ },
+ {
+  "slug": "stanford",
+  "name": "Stanford University",
+  "body": "Associated Students of Stanford University (ASSU)",
+  "country": "United States",
+  "lat": 37.428,
+  "lon": -122.17,
+  "word": "STANFORD"
+ },
+ {
+  "slug": "cambridge",
+  "name": "University of Cambridge",
+  "body": "Cambridge Students' Union",
+  "country": "United Kingdom",
+  "lat": 52.204,
+  "lon": 0.115,
+  "word": "CAMBRIDGE"
+ },
+ {
+  "slug": "caltech",
+  "name": "California Institute of Technology",
+  "body": "Graduate Student Council (Board of Directors)",
+  "country": "United States",
+  "lat": 34.138,
+  "lon": -118.125,
+  "word": "CALTECH"
+ },
+ {
+  "slug": "eth",
+  "name": "ETH Zurich",
+  "body": "VSETH (ETH Zurich student association)",
+  "country": "Switzerland",
+  "lat": 47.376,
+  "lon": 8.548,
+  "word": "ETH"
+ },
+ {
+  "slug": "ucl",
+  "name": "University College London",
+  "body": "Students' Union UCL",
+  "country": "United Kingdom",
+  "lat": 51.525,
+  "lon": -0.134,
+  "word": "UCL"
+ },
+ {
+  "slug": "nus",
+  "name": "National University of Singapore",
+  "body": "NUS Students' Union",
+  "country": "Singapore",
+  "lat": 1.297,
+  "lon": 103.776,
+  "word": "NUS"
+ },
+ {
+  "slug": "hku",
+  "name": "The University of Hong Kong",
+  "body": "Students (via the International Affairs Office)",
+  "country": "Hong Kong SAR, China",
+  "lat": 22.283,
+  "lon": 114.137,
+  "word": "HKU"
+ },
+ {
+  "slug": "ntu",
+  "name": "Nanyang Technological University",
+  "body": "NTU Students' Union",
+  "country": "Singapore",
+  "lat": 1.348,
+  "lon": 103.683,
+  "word": "NTU"
+ }
+]
