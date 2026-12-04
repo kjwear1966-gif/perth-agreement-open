@@ -1,0 +1,14 @@
+{
+"en": "Invitations are going out in stages. {inv} universities invited · {b} more whose email bounced · {list} on the list (as of {date})",
+"fr": "Les invitations partent par étapes. {inv} universités invitées · {b} autres dont l’e-mail n’a pas été distribué · {list} sur la liste (au {date})",
+"es": "Las invitaciones se envían por etapas. {inv} universidades invitadas · {b} más cuyo correo rebotó · {list} en la lista (a {date})",
+"ar": "تُرسَل الدعوات على مراحل. {inv} جامعة مدعوّة · {b} أخرى لم يصلها البريد الإلكتروني · {list} في القائمة (حتى {date})",
+"zh": "邀请正分批发出。已邀请 {inv} 所大学 · 另有 {b} 所邮件被退回 · 名单共 {list} 所(截至 {date})",
+"ru": "Приглашения рассылаются поэтапно. Приглашено университетов: {inv} · ещё {b}: письмо не доставлено · в списке: {list} (на {date})",
+"pt": "Os convites estão a ser enviados por etapas. {inv} universidades convidadas · mais {b} cujo e-mail foi devolvido · {list} na lista (em {date})",
+"hi": "निमंत्रण चरणों में भेजे जा रहे हैं। {inv} विश्वविद्यालय आमंत्रित · {b} और, जिनका ईमेल वापस लौटा · सूची में {list} ({date} तक)",
+"id": "Undangan dikirim secara bertahap. {inv} universitas diundang · {b} lainnya, email gagal terkirim · {list} dalam daftar (per {date})",
+"ja": "招待は段階的に送っています。招待済みの大学 {inv} · メールが届かなかった大学 {b} · リスト掲載 {list}({date}現在)",
+"de": "Die Einladungen gehen schrittweise hinaus. {inv} Universitäten eingeladen · {b} weitere, E-Mail unzustellbar · {list} auf der Liste (Stand {date})",
+"sw": "Mialiko inatumwa kwa awamu. Vyuo vikuu {inv} vimealikwa · vingine {b}, barua pepe haikufika · {list} kwenye orodha (hadi {date})"
+}
