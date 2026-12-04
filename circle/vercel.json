@@ -1,0 +1,156 @@
+{
+  "rewrites": [
+    {
+      "source": "/j/:code",
+      "destination": "/api/circles?path=j/:code"
+    },
+    {
+      "source": "/certificate/sample",
+      "destination": "/api/circles?path=certificate/sample"
+    },
+    {
+      "source": "/circles",
+      "destination": "/api/circles?path="
+    },
+    {
+      "source": "/circles/:path*",
+      "destination": "/api/circles?path=:path*"
+    },
+    {
+      "source": "/practice",
+      "destination": "/api/circles?path=practice"
+    },
+    {
+      "source": "/practice/:path*",
+      "destination": "/api/circles?path=practice/:path*"
+    },
+    {
+      "source": "/:l(fr|es|ar|zh|ru|pt|hi|id|ja|de|sw)/:p(faq|publishing-rules|bigger-picture|how-we-invite)",
+      "destination": "/:l/:p.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/bigger-picture",
+      "destination": "/bigger-picture.html"
+    },
+    {
+      "source": "/how-we-invite",
+      "destination": "/how-we-invite.html"
+    },
+    {
+      "source": "/outreach",
+      "destination": "/outreach.html"
+    },
+    {
+      "source": "/publishing-rules",
+      "destination": "/publishing-rules.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/ideas/merges",
+      "destination": "/api/circles?path=merges"
+    },
+    {
+      "source": "/ideas/:id(\\d+)",
+      "destination": "/api/pub?r=ideas-page&id=:id"
+    },
+    {
+      "source": "/ideas",
+      "destination": "/api/pub?r=ideas-page"
+    },
+    {
+      "source": "/api/ideas.json",
+      "destination": "/api/pub?r=ideas-json"
+    },
+    {
+      "source": "/api/practice-top5.json",
+      "destination": "/api/pub?r=practice-top5"
+    },
+    {
+      "source": "/api/map",
+      "destination": "/api/pub?r=map"
+    },
+    {
+      "source": "/api/outreach",
+      "destination": "/api/pub?r=outreach"
+    },
+    {
+      "source": "/api/heldback",
+      "destination": "/api/pub?r=heldback"
+    },
+    {
+      "source": "/api/moderation-day",
+      "destination": "/api/pub?r=moderation-day"
+    },
+    {
+      "source": "/api/file",
+      "destination": "/api/pub?r=file"
+    },
+    {
+      "source": "/api/circle",
+      "destination": "/api/pub?r=circle"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/practice-top5.json",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Origin"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, s-maxage=60"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/((?!api/).*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, no-cache, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/circles.js": {
+      "includeFiles": "lib/circles/assets/**"
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/circles?path=cron",
+      "schedule": "5 1 * * *"
+    },
+    {
+      "path": "/api/circles?path=practice-cron",
+      "schedule": "0 0,8,16 * * *"
+    }
+  ]
+}
