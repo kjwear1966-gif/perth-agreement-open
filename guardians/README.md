@@ -1,23 +1,26 @@
-# Guardians: each university's own public platform
+# Guardians: each Guardian's own public platform
 
-Guardians would not guard what humanity thinks. They would guard humanity's chance to think freely, fairly and equally.
+Guardians do not guard what humanity thinks. They guard humanity's opportunity to think freely, fairly and equally.
 
-Each Guardian university has its own page at `https://theperthagreement.com/guardians/<name>`. What it sends us is published there **word for word**.
+Each Guardian has its own page at `https://theperthagreement.com/guardians/<name>`. A Guardian can be a university, a research group or a student group. What it sends us is published there **word for word**, in any language.
 
 ## Where entries are kept
 
-- Every entry is a file in this folder: `guardians/<name>/<number>-<date>.md` (or the file the Guardian sent).
+- Every entry is a file in this folder: `guardians/<name>/<number>-<date>.md`, or the document the Guardian sent, stored under `guardians/<name>/`.
 - `guardians/LEDGER.csv` lists every entry with its SHA-256 fingerprint. New lines are only ever added at the end.
-- `guardians/registry.json` lists the confirmed Guardians. It is empty until the first university is confirmed. The public list is shown from 20 December 2026.
-- `guardians/sample/` is a sample only. Sample University is not a real Guardian.
+- The fingerprint is the SHA-256 of that published file, exactly as stored: the words from the email, or the attached document. If both are sent, each is stored as its own file, with its own fingerprint.
+- `guardians/registry.json` lists the confirmed Guardians. A university is listed only with its authorisation. It is empty until the first Guardian is confirmed. The public list is shown from 20 December 2026.
+- `guardians/sample/` is a sample only. Sample University is an example, not a participating Guardian.
 
-## Why an edit or removal would show
+## Entries stay in the public record
 
+- We do not edit, shorten, translate or otherwise alter an entry. We never publish an altered version.
+- Entries stay in the public record. A Guardian may publish an updated version at any time. The earlier entry stays visible, with its own fingerprint.
 - Git keeps a public history of every change to this repository.
 - Each entry's fingerprint is shown on its page. Change one letter and the fingerprint changes completely.
-- Anyone can keep a copy (a clone or a fork). If an entry were later changed or removed, the copy would prove it.
+- Anyone can keep a copy (a clone or a fork). If an entry were later changed, the copy and the fingerprint would prove it. Keeping your own copy is the strongest protection.
 
-Honest limit: the custodian controls this repository and the website, so nothing here makes an edit technically impossible. What it does is make any edit or removal visible to anyone who keeps a copy. Guardians are encouraged to keep their own copy.
+Honest limit: the custodian controls this repository and the website, so nothing here makes an edit technically impossible. What it does is make any edit visible to anyone who keeps a copy.
 
 ## Check an entry yourself
 
@@ -31,8 +34,11 @@ git log --follow -- guardians/sample/0001-2026-12-05.md   # every change, ever
 ## How a Guardian publishes
 
 1. Email contact@theperthagreement.com from the address you used to say yes, with the subject "Guardian publication".
-2. Put your words in the email, or attach a file.
-3. The custodian's assistant publishes it word for word, with its fingerprint. We aim to do this within 7 days.
-4. We reply with the link and the fingerprint, so you can check it.
+2. Write your contribution in the email, or attach a document, in any language.
+3. We confirm with you, by replying to your original yes, that it really came from you.
+4. The custodian's assistant aims to publish it word for word within seven days, with its fingerprint.
+5. We email you the public link and the fingerprint, so you can check it yourself. Keep that email. If the page ever stops matching the fingerprint, you will know it was changed.
 
-We do not edit, shorten or translate an entry. If a Guardian asks us to remove its own entry, the removal is recorded in this history and in LEDGER.csv with the reason.
+If we cannot publish something, for example because it is unlawful or contains someone's personal details, we will tell you why. We never publish an altered version.
+
+No fees. No approval of your opinions. No obligation to endorse The Perth Agreement.
