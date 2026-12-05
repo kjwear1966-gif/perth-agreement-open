@@ -1,0 +1,31 @@
+# Keeps a public copy of each week's results download (per-idea totals only; see results/README.md).
+# Runs every Friday at 02:00 UTC (10:00 AM AWST), one hour after the weekly snapshot boundary.
+name: weekly-results
+on:
+  schedule:
+    - cron: "0 2 * * 5"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download this week's results
+        run: |
+          set -euo pipefail
+          mkdir -p results/weekly
+          curl -fsS https://circle.theperthagreement.com/api/results.json -o /tmp/r.json
+          WEEK=$(python3 -c "import json;print(json.load(open('/tmp/r.json'))['week_of'])")
+          if [ ! -f "results/weekly/$WEEK.json" ]; then
+            cp /tmp/r.json "results/weekly/$WEEK.json"
+            curl -fsS "https://circle.theperthagreement.com/api/results.csv?week=$WEEK" -o "results/weekly/$WEEK.csv"
+            (cd results/weekly && sha256sum "$WEEK.json" "$WEEK.csv" > "$WEEK.sha256")
+          fi
+      - name: Commit if new
+        run: |
+          git config user.name "weekly-results"
+          git config user.email "actions@users.noreply.github.com"
+          git add results/weekly
+          if ! git diff --cached --quiet; then git commit -m "Weekly results copy"; git push; fi
